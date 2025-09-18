@@ -1,0 +1,5 @@
+{
+  "name": "Gemini ChatLink",
+  "description": "A real-time chat application with instant message translation powered by Gemini. Share a link to start a conversation with anyone, anywhere.",
+  "requestFramePermissions": []
+}
